@@ -1,0 +1,63 @@
+---
+import Layout from '../../../layouts/BlogPost.astro';
+---
+
+<Layout
+	title="Tumblefuse support — Peculiar Engineer"
+	description="How to play, common questions, and contact details for the Tumblefuse iOS app."
+	kind="page"
+	showDate={false}
+>
+	<h2>How to play</h2>
+	<ul>
+		<li>
+			<strong>Roll:</strong> Swipe (or tap an adjacent tile/die) to push a die and roll its top
+			face. Subtle edge pips on each die show what face will roll on top in each direction.
+		</li>
+		<li>
+			<strong>Shove:</strong> Tap <strong>Shove</strong> before pushing to slide a die without
+			changing its top face. Shove stays armed until a die slides.
+		</li>
+		<li>
+			<strong>Match:</strong> Connect 2 or more 1s or 2s (3 or more 3s, etc.) to ignite a
+			3-turn fuse.
+		</li>
+		<li>
+			<strong>Chain:</strong> When a lit die detonates, it ignites adjacent dice of the next
+			number (1→2→3→4→5→6→1) on a 1-turn fuse, regardless of group size.
+		</li>
+	</ul>
+
+	<h2>Common questions</h2>
+
+	<h3>How do I undo a mistake or get a hint?</h3>
+	<p>
+		Tap <strong>Undo</strong> or <strong>Restart</strong> in the top bar anytime. If you're stuck,
+		tap <strong>Hint</strong> at the bottom to highlight the next optimal move without spoiling
+		the rest of the puzzle.
+	</p>
+
+	<h3>Does the Daily Puzzle require an internet connection?</h3>
+	<p>
+		No. Every Daily Puzzle is deterministically generated and verified on-device from the calendar
+		date, so everyone gets the same puzzle completely offline.
+	</p>
+
+	<h3>How do I turn off sound or haptics, or reset my progress?</h3>
+	<p>
+		Open <strong>Settings</strong> from the title screen or top bar to toggle Sound FX and
+		Haptics, or use <strong>Reset Progress</strong> to clear your saved levels and streaks.
+	</p>
+
+	<h2>Contact</h2>
+	<p>
+		Email <a href="mailto:apps@peculiarengineer.com">apps@peculiarengineer.com</a>. I usually
+		reply within a few days.
+	</p>
+
+	<hr />
+	<p>
+		<a href="/apps/tumblefuse/">Tumblefuse</a> ·
+		<a href="/apps/tumblefuse/privacy/">Privacy policy</a>
+	</p>
+</Layout>
