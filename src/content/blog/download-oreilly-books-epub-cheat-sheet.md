@@ -67,3 +67,5 @@ file "book.epub"
 ```
 
 That is the whole thing. Built for learning, against your own content. Mind the terms of service of anything you point software at.
+
+Once you have the EPUB on disk, you can open it offline on iPhone, iPad, or web with [Bookary on the App Store](https://apps.apple.com/us/app/bookary/id6824530373) ([bookary.io](https://bookary.io)) — unlimited free local reading with no account required.
